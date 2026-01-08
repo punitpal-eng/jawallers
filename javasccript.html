@@ -1,0 +1,151 @@
+<style>
+    
+
+    .quick-section {
+        padding: 50px 20px;
+        text-align: center;
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #ffffff;
+    }
+
+    .heading {
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .sub {
+        font-size: 16px;
+        max-width: 650px;
+        margin: auto;
+        color: #666;
+        margin-bottom: 40px;
+    }
+
+    /* GRID */
+    .box-grid {
+        max-width: 1100px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    /* SINGLE BOX */
+    .box {
+        background: #fff;
+        padding: 25px 15px;
+        border-radius: 20px;
+        box-shadow: 0px 10px 0px #ffde9b;
+        border: 1px solid #eee;
+        transition: 0.3s;
+    }
+
+    .box:hover {
+        transform: translateY(-8px);
+    }
+
+    .icon-wrap {
+        width: 90px;
+        height: 90px;
+        background: #ffe7b7;
+        border-radius: 50%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+    .icon-wrap img {
+        width: 60px;
+    }
+
+    .box h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .box p {
+        font-size: 14px;
+        color: #444;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 900px) {
+        .box-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media(max-width: 600px) {
+        .box-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+</style>
+
+
+
+
+<section class="quick-section  ">
+
+    <h2> We Support Trans Persons In Building Independent, Stable Futures.</h2>
+    
+    <div class="box-grid mt-4">
+
+        <!-- BOX 1 -->
+        <div class="box">
+            <div class="icon-wrap">
+                <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+            </div>
+            <h3>Skill Training </h3>
+            
+        </div>
+
+        <!-- BOX 2 -->
+        <div class="box">
+            <div class="icon-wrap">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+            </div>
+            <h3>Digital Literacy</h3>
+            
+        </div>
+
+        <!-- BOX 3 -->
+        <div class="box">
+            <div class="icon-wrap">
+                <img src="https://cdn-icons-png.flaticon.com/512/3208/3208757.png">
+            </div>
+            <h3>Job Linkage Micro-grants (30k-50k)</h3>
+           
+        </div>
+
+        <!-- BOX 4 -->
+        <div class="box">
+            <div class="icon-wrap">
+                <img src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png">
+            </div>
+            <h3>Business Support &  Mntorship</h3>
+           
+        </div>
+
+        <!-- BOX 5 -->
+        <div class="box">
+            <div class="icon-wrap">
+                <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+            </div>
+            <h3>Market Linkages</h3>
+           
+        </div>
+
+        
+
+    </div>
+</section>
+
+
+
